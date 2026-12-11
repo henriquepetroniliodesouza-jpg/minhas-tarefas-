@@ -1,0 +1,98 @@
+* {
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+
+    background-color: rgba(83, 83, 83, 0.815);
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+
+}
+
+.container {
+
+    background: rgb(255, 69, 56);
+    padding: 25px;
+    border-radius: 8px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+
+}
+
+h1 {
+
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+    font-size: 30px;
+
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input [type="text"] {
+
+    flex: 1;
+    padding: 6px;
+    border: 1px solid rgb(0, 46, 252);
+    border-radius: 6px;
+    font-size: 16px;
+
+
+}
+
+button { 
+
+    padding: 10px 15px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+
+button:hover {
+
+    background-color: rgb(28, 31, 231);
+}
+
+/* Lista e itens (<li>) */
+ul {
+    list-style: none; /* Remove as bolinhas padrão da lista */
+}
+
+li {
+    background-color: #f9f9f9;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+li:hover {
+    background-color: #f1f1f1;
+}
+
+/* Classe para tarefas finalizadas */
+.concluida {
+    text-decoration: line-through;
+    color: #888888;
+    background-color: #ececec;
+}
